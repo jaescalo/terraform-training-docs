@@ -1,4 +1,7 @@
-{
+export default {
+  "index": {
+    "title": "What is the State File?"
+  },
   "12a-state-storage": {
     "title": "State Storage"
   },
@@ -8,4 +11,4 @@
   "12c-state-best-practices": {
     "title": "State Best Practices"
   }
-}
+};

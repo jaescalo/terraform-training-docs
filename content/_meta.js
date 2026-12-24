@@ -1,4 +1,4 @@
-{
+export default {
   "index": {
     "title": "Introduction"
   },
@@ -20,11 +20,5 @@
   "exercises": {
     "title": "Exercises",
     "type": "page"
-  },
-  "contact": {
-    "title": "Contact ↗",
-    "type": "page",
-    "href": "",
-    "newWindow": true
   }
-}
+};

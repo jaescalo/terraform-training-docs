@@ -36,18 +36,18 @@ Just merge to `main` and automation will take care of the deployment!
 
 ## 📖 Course Structure
 
-- **[Introduction](./pages/index.mdx)** - What is Terraform and Infrastructure as Code
-- **[Requirements](./pages/requirements/)** - Prerequisites and API setup
-- **[Terraform](./pages/terraform/)** - Core Terraform concepts and features
+- **[Introduction](./content/index.mdx)** - What is Terraform and Infrastructure as Code
+- **[Requirements](./content/requirements/)** - Prerequisites and API setup
+- **[Terraform](./content/terraform/)** - Core Terraform concepts and features
   - Declarative Language
   - Core Workflow
   - Providers, Resources & Data Sources
   - Variables, Locals & Expressions
   - Meta-Arguments & Functions
   - Modules & State Management
-- **[Use Cases](./pages/use-cases/)** - Real-world Akamai implementations
-- **[Exercises](./pages/exercises/)** - Hands-on practice exercises
-- **[Appendix](./pages/appendix/)** - Additional resources and reference materials
+- **[Use Cases](./content/use-cases/)** - Real-world Akamai implementations
+- **[Exercises](./content/exercises/)** - Hands-on practice exercises
+- **[Appendix](./content/appendix/)** - Additional resources and reference materials
 
 ## 🛠️ Technologies
 
@@ -66,4 +66,4 @@ Contributions are welcome! Please feel free to submit issues or pull requests to
 
 ## 📞 Support
 
-For questions or issues related to this training, please refer to the [Helpful Links](./pages/helpful-links/) section or contact the Akamai Advanced Solutions Team.
+For questions or issues related to this training, please refer to the [Helpful Links](./content/helpful-links/) section or contact the Akamai Advanced Solutions Team.

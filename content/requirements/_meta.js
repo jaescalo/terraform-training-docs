@@ -1,4 +1,4 @@
-{
+export default {
   "prerequisites": {
     "title": "Prerequisites"
   },
@@ -11,4 +11,4 @@
   "akamai-api": {
     "title": "Akamai API"
   }
-}
+};
