@@ -1,4 +1,4 @@
-{
+export default {
   "1-declarative-language": {
     "title": "1. Declarative Language"
   },
@@ -22,7 +22,7 @@
   },
   "8-expressions": {
     "title": "8. Expressions"
-  } ,
+  },
   "9-meta-arguments": {
     "title": "9. Meta-Arguments"
   },
@@ -41,4 +41,4 @@
   "14-troubleshooting": {
     "title": "14. Troubleshooting"
   }
-}
+};
