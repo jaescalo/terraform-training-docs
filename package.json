@@ -4,6 +4,9 @@
   "private": true,
   "description": "Terraform Training documentation site",
   "packageManager": "pnpm@9.2.0",
+  "engines": {
+    "node": "26.x"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
